@@ -1,3 +1,5 @@
+
+
 # Self-Training for Sample-Efficient Active Learning for Text Classification with Pre-Trained Language Models
 
 Experiment code for the paper [Self-Training for Sample-Efficient Active Learning for Text Classification with Pre-Trained Language Models](https://arxiv.org/pdf/2406.09206).    
@@ -17,7 +19,7 @@ Accepted at EMNLP 2024 Main.
 To install the required dependencies, run:
 
 ```bash
-pip -r requirements.txt
+pip install -r requirements.txt
 ```
 
 Note: For the sake of any easier installation, we included `faiss-gpu` as a dependency here. 
